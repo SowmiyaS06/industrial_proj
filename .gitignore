@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+
+# Environment files
+backend/.env
+frontend/.env
+
+# Runtime/storage artifacts
+backend/uploads/
+backend/storage/
+
+# Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

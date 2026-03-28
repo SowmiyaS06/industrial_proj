@@ -1,0 +1,1 @@
+["AI PDF Summarizer smoke test document. FastAPI handles upload, summary, and RAG question answering. FAISS retrieval should return relevant chunks."]

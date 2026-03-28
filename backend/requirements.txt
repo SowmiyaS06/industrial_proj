@@ -1,0 +1,11 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pymongo==4.11.3
+pydantic-settings==2.8.1
+python-dotenv==1.0.1
+pdfplumber==0.11.5
+sentence-transformers==3.4.1
+faiss-cpu==1.10.0
+numpy==2.2.3
+openai==1.72.0
